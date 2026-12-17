@@ -1,0 +1,6 @@
+{
+  "name": "Horyzont Mini ERP",
+  "description": "Modułowy system zarządzania zasobami jednostki organizacyjnej oparty o design system Horyzont.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
